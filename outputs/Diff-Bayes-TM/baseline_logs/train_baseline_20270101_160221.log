@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/GM-Final-TME/experiments/Diff-Bayes-TM/baseline/Diff-Bayes-TM/scripts/run_main.py", line 19, in <module>
+    from TME_train_test.diffusion_trainer import DiffusionTrainer
+  File "/content/drive/MyDrive/GM-Final-TME/experiments/Diff-Bayes-TM/baseline/Diff-Bayes-TM/TME_train_test/diffusion_trainer.py", line 9, in <module>
+    from ema_pytorch import EMA
+ModuleNotFoundError: No module named 'ema_pytorch'

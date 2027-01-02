@@ -33,7 +33,7 @@ def em_iteration(x, y, rm, num_epoch, mask=None):
     rm, x_final = rm.to(device), x.clone()
     x_known = x.clone()
     loss_min = torch.empty(length,).to(device)
-    loss_min[:] = np.Inf
+    loss_min[:] = np.inf
 
     div = rm.sum(dim=1)
     zero_mask = (div!=0)

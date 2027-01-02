@@ -1,0 +1,20 @@
+尝试访问的TM文件路径: /content/drive/MyDrive/GM-Final-TME/experiments/Diff-Bayes-TM/baseline/Diff-Bayes-TM/Datasets/geant_tm.csv
+尝试访问的RM文件路径: /content/drive/MyDrive/GM-Final-TME/experiments/Diff-Bayes-TM/baseline/Diff-Bayes-TM/Datasets/geant_rm.csv
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/GM-Final-TME/experiments/Diff-Bayes-TM/baseline/Diff-Bayes-TM/scripts/run_main.py", line 95, in <module>
+    main(args)
+    ~~~~^^^^^^
+  File "/content/drive/MyDrive/GM-Final-TME/experiments/Diff-Bayes-TM/baseline/Diff-Bayes-TM/scripts/run_main.py", line 25, in main
+    train_loader, test_loader, scale = build_dataloader(data_root=args.data_root, dataset_name=args.dataset, flow_known_rate=args.flow_known_rate,
+                                       ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                                        batch_size=args.batch_size, random_seed=args.seed, mode=args.mode, train_size=args.train_size,
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                                        test_size=args.test_size, window=args.seq_length)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/drive/MyDrive/GM-Final-TME/experiments/Diff-Bayes-TM/baseline/Diff-Bayes-TM/Utils/data_utils.py", line 56, in build_dataloader
+    train_dataset = TMDataset(tm_filepath, train_size, 0, flow_known_rate, window, scale, random_seed)
+  File "/content/drive/MyDrive/GM-Final-TME/experiments/Diff-Bayes-TM/baseline/Diff-Bayes-TM/Utils/data_utils.py", line 86, in __init__
+    data = self.read_data(tm_filepath, num_samples, start_time, scale)
+  File "/content/drive/MyDrive/GM-Final-TME/experiments/Diff-Bayes-TM/baseline/Diff-Bayes-TM/Utils/data_utils.py", line 104, in read_data
+    raise FileNotFoundError(f"File {tm_filepath} does not exist.")
+FileNotFoundError: File /content/drive/MyDrive/GM-Final-TME/experiments/Diff-Bayes-TM/baseline/Diff-Bayes-TM/Datasets/geant_tm.csv does not exist.
